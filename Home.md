@@ -1,1 +1,1 @@
-For documentation on both this plugin and https://github.com/dragonwithafez/Romaji2Hiragana, see the Romaji2Hiragana wiki at https://github.com/dragonwithafez/Romaji2Hiragana/wiki.
+For documentation on both this plugin and [Romaji2Hiragana](https://github.com/dragonwithafez/Romaji2Hiragana), see [the Romaji2Hiragana wiki](https://github.com/dragonwithafez/Romaji2Hiragana/wiki).
